@@ -29,7 +29,7 @@ The first step to printing the septagon background was to load it into the Maker
 
 [<img src="https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/Print%20Preview.gif?raw=true">](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/videos/Print%20Preview.mov?raw=true)
 
-Now I was ready to send the print to the printer.
+Now it was ready to be sent to the printer.
 
 ### The Printer
 #### Images
@@ -39,3 +39,5 @@ Now I was ready to send the print to the printer.
 ![Printer](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/IMG_1358.JPG?raw=true)
 ![Printer](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/IMG_1359.JPG?raw=true)
 
+#### Video
+A Video of the printing process can be found here. <img src="https://youtube.com/favicon.ico" width="25"> https://www.youtube.com/watch?v=0rEIWIGbftQ
