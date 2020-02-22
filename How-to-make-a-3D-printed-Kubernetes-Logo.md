@@ -27,8 +27,15 @@ once I exported my stl file I was ready to print.
 
 The first step to printing the septagon background was to load it into the Makerbot print software. From here I was able to adjust the size of my print and run print previews to get the estimated weight and print time for my object.
 
-<video src="https://github.com/matthew-js-porter/kubernetes-logo/blob/master/videos/Print%20Preview.mov?raw=true" width="320" height="200" controls preload></video>
-
-
-
 [<img src="https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/Print%20Preview.gif?raw=true">](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/videos/Print%20Preview.mov?raw=true)
+
+Now I was ready to send the print to the printer.
+
+### The Printer
+#### Images
+![Printer](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/IMG_1356.JPG?raw=true)
+![Printer](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/IMG_1360.JPG?raw=true)
+![Printer](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/IMG_1357.JPG?raw=true)
+![Printer](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/IMG_1358.JPG?raw=true)
+![Printer](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/IMG_1359.JPG?raw=true)
+
