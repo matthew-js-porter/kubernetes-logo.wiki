@@ -22,3 +22,13 @@ I decided that I wanted to print out the blue septagon using a 3D printer and th
 <img src="https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/Screen%20Shot%202020-02-17%20at%209.41.37%20PM.png?raw=true" width="900">
 
 once I exported my stl file I was ready to print.
+
+## Printing the 3D object
+
+The first step to printing the septagon background was to load it into the Makerbot print software. From here I was able to adjust the size of my print and run print previews to get the estimated weight and print time for my object.
+
+<video src="https://github.com/matthew-js-porter/kubernetes-logo/blob/master/videos/Print%20Preview.mov?raw=true" width="320" height="200" controls preload></video>
+
+
+
+[<img src="https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/Print%20Preview.gif?raw=true">](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/videos/Print%20Preview.mov?raw=true)
