@@ -40,8 +40,28 @@ Now it was ready to be sent to the printer.
 ![Printer](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/IMG_1359.JPG?raw=true)
 
 #### Video
-A Video of the printing process can be found here. <img src="https://youtube.com/favicon.ico" width="25"> https://www.youtube.com/watch?v=0rEIWIGbftQ
+A Video of the printing process can be found here.  
+<img src="https://youtube.com/favicon.ico" width="25"> https://www.youtube.com/watch?v=0rEIWIGbftQ
 
 #### The Printed Septagon
 ![Septagon](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/IMG_1369.JPG?raw=true)
 ![Septagon](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/IMG_1370.JPG?raw=true)
+
+I was pretty happy with how the print turned out! One weird thing that happened was the Makerbot added a thin base at the bottom. I think this was to give it some stability when printing. I was able to remove it pretty easily with a spatula tool. Next thing was to create the ship wheel.
+
+## Creating the Ship Wheel
+
+For the ship Wheel I decided to print a sticker of it using my Cricut. The Cricut Design Studio made it really easy to import the [Kubernetes logo](https://raw.githubusercontent.com/matthew-js-porter/kubernetes-logo/master/images/Kubernetes_logo.png) and remove the background so that it would just print the ship wheel.
+
+![Cricut Design Studio](https://raw.githubusercontent.com/matthew-js-porter/kubernetes-logo/master/images/Cricut%20Design%20Studio.png)
+
+I made this a public image so you can easily import into your own design space and print.  
+https://design.cricut.com/landing/project-detail/5e4c9beebd45a606a91d6be1
+
+Now it was time to print the sticker.
+
+### Printing the Ship Wheel
+
+![Cricut](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/Cricut_Closed.JPG?raw=true)
+
+
