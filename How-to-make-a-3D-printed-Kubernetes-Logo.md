@@ -73,3 +73,6 @@ That's it! My K8s logo is completed and now it's time to display it on my desk.
 
 ![Finished K8s logo](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/Finished.JPG?raw=true)
 ![Finished K8s Logo on Desk](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/Finished_Desk.JPG?raw=true)
+
+## Special Thanks
+Thanks to [The Champaign County Library](https://www.champaigncountylibrary.org/) for making the 3D printer available to the public, and to my wife for teaching me how to use her Cricut.
