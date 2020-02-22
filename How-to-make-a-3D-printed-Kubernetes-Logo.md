@@ -41,3 +41,7 @@ Now it was ready to be sent to the printer.
 
 #### Video
 A Video of the printing process can be found here. <img src="https://youtube.com/favicon.ico" width="25"> https://www.youtube.com/watch?v=0rEIWIGbftQ
+
+#### The Printed Septagon
+![Septagon](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/IMG_1369.JPG?raw=true)
+![Septagon](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/IMG_1370.JPG?raw=true)
