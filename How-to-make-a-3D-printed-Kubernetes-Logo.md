@@ -63,5 +63,8 @@ Now it was time to print the sticker.
 ### Printing the Ship Wheel
 
 ![Cricut](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/Cricut_Closed.JPG?raw=true)
+[<img src="https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/Cricut.gif?raw=true">](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/videos/Cricut.MOV?raw=true)
+
+Once the sticker was printed I used the tools that came with the Cricut to cut out the sticker and apply it to the 3D printed base.
 
 
