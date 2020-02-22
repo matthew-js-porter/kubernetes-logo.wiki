@@ -67,4 +67,9 @@ Now it was time to print the sticker.
 
 Once the sticker was printed I used the tools that came with the Cricut to cut out the sticker and apply it to the 3D printed base.
 
+## The finished Product
 
+That's it! My K8s logo is completed and now it's time to display it on my desk.
+
+![Finished K8s logo](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/Finished.JPG?raw=true)
+![Finished K8s Logo on Desk](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/Finished_Desk.JPG?raw=true)
