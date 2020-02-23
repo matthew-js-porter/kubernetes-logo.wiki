@@ -19,7 +19,7 @@ I wanted to learn something new and 3D printing has always been something that h
 
 I decided that I wanted to print out the blue septagon using a 3D printer and the ship wheel would be a sticker printed from the cricut. I used SketchUp to create my background shape. It was a easy as selecting the polygon tool and selecting the number of sides I needed.
 
-<img src="https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/Screen%20Shot%202020-02-17%20at%209.41.37%20PM.png?raw=true" width="900">
+[<img src="https://github.com/matthew-js-porter/kubernetes-logo/blob/master/images/Screen%20Shot%202020-02-17%20at%209.41.37%20PM.png?raw=true" width="900">](https://github.com/matthew-js-porter/kubernetes-logo/blob/master/Logo%20Background.stl)
 
 once I exported my stl file I was ready to print.
 
